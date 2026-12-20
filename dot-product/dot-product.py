@@ -6,7 +6,4 @@ def dot_product(x: list, y: list) -> float:
     """
     # Write code here
     pass
-
-    product = np.dot(x,y)
-
-    return product
+    return np.dot(x,y)
